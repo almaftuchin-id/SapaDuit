@@ -1,3 +1,9 @@
+# Download & Changelog
+Halaman Download & Changelog bisa langsung menuju ke begian Release
+
+[Halaman Download dan Changelog](https://github.com/almaftuchin-id/SapaDuit/releases/tag/Release)
+
+
 > Saat ini baru mendukung beberapa bank dan ewallet karena keterbatasan untuk uji coba yang mana saya belum menggunakan bank selain dari yang disebutkan dibawah.
 
 > Jika kalian punya bank atau aplikasi yang mau ditambahkan kedalam daftar dukungan, silakan kirimkan screenshot notifikasi uang keluar dan uang masuk melalui halaman "Issues" pastikan Nama dan nomor rekening jika tampil di notifikasi tolong disensor ya.
@@ -7,6 +13,7 @@
 SapaDuit adalah aplikasi Android yang memantau notifikasi dari aplikasi pilihan, mengenali notifikasi transaksi uang masuk dan keluar, lalu menyimpan riwayatnya di perangkat. Aplikasi juga dapat membacakan ringkasan transaksi dan, jika diaktifkan, mengirim ringkasan transaksi ke webhook HTTPS milik Anda.
 
 > **Penting:** SapaDuit membaca notifikasi aplikasi yang Anda pilih. Pastikan Anda memahami izin yang diberikan dan hanya mengaktifkan aplikasi sumber yang Anda percaya.
+> Saat ini baru mendukung beberapa bank dan ewallet karena keterbatasan untuk uji coba yang mana saya mbelum menggunakan bank selain dari yang disebutkan dibawah.
 
 ## Dukungan aplikasi:
 - Bank Blu BCA
@@ -22,6 +29,11 @@ SapaDuit adalah aplikasi Android yang memantau notifikasi dari aplikasi pilihan,
 - GoPay
 - ShopeePay
 - AstraPay
+- QRIS yang diterbitkan oleh bank diatas
+
+Kok cuman dikit bank / ewallet yang mendukung?
+Karena saya gak punya app bank selain diatas jadi belum bisa uji coba, maka dari itu dukung app ini dengan cara mengirimkan screenshot notifikasi transaksi keluar ataupun masuk melalui halaman "Issue"
+> Jika di notifikasi itu ada nama atau nomor rekening yang tampil, wajib di sensor
 
 ## Fitur
 
