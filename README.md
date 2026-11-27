@@ -1,6 +1,6 @@
 > Saat ini baru mendukung beberapa bank dan ewallet karena keterbatasan untuk uji coba yang mana saya belum menggunakan bank selain dari yang disebutkan dibawah.
 
-> Jika kalian punya bank atau aplikasi yang mau ditambahkan kedalam daftar dukungan, silakan kirimkan screenshot notifikasi uang keluar dan uang masuk melalui halaman "Issues"
+> Jika kalian punya bank atau aplikasi yang mau ditambahkan kedalam daftar dukungan, silakan kirimkan screenshot notifikasi uang keluar dan uang masuk melalui halaman "Issues" pastikan Nama dan nomor rekening jika tampil di notifikasi tolong disensor ya.
 
 # SapaDuit
 
