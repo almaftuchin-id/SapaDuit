@@ -2,7 +2,7 @@
 Halaman Download & Changelog bisa langsung menuju ke begian Release
 
 - [Halaman Download](https://github.com/almaftuchin-id/SapaDuit/releases/download/1.0.1/Almaftuchin.-.SapaDuit.apk)
-- [Halaman Changelog](https://github.com/almaftuchin-id/SapaDuit/releases/tag/1.0.0)
+- [Halaman Changelog](https://github.com/almaftuchin-id/SapaDuit/releases/tag/1.0.1)
 
 > Saat ini baru mendukung beberapa bank dan ewallet karena keterbatasan untuk uji coba yang mana saya belum menggunakan bank selain dari yang disebutkan dibawah.
 
